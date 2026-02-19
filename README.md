@@ -1,20 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Flora Tissues Inventory Assistant
 
-# Run and deploy your AI Studio app
+This is a full-stack inventory management system built with React, Express, and SQLite.
 
-This contains everything you need to run your app locally.
+## 🚀 Getting Started
 
-View your app in AI Studio: https://ai.studio/apps/1df039c8-98fd-4d84-b523-047bdf0d95eb
+### 1. Prerequisites
+- Node.js (v18 or higher)
+- npm
 
-## Run Locally
+### 2. Installation
+```bash
+npm install
+```
 
-**Prerequisites:**  Node.js
+### 3. Environment Variables
+Create a `.env` file in the root directory and add your Gemini API key:
+```env
+GEMINI_API_KEY=your_api_key_here
+```
 
+### 4. Development
+To run the app in development mode:
+```bash
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 5. Production
+To build and run the app in production mode:
+```bash
+npm run build
+npm start
+```
+
+## ⚠️ Important Note on Hosting
+This is a **Full-Stack Application** with a Node.js backend and a SQLite database. 
+- **It will NOT work on GitHub Pages**, as GitHub Pages only supports static websites.
+- To host this online, you need a provider that supports Node.js, such as:
+  - Render
+  - Railway
+  - Heroku
+  - DigitalOcean
+  - Vercel (requires some configuration for the Express backend)
+
+## 🛠 Tech Stack
+- **Frontend**: React, Tailwind CSS, Lucide Icons, Motion
+- **Backend**: Node.js, Express
+- **Database**: SQLite (better-sqlite3)
+- **AI**: Google Gemini API
