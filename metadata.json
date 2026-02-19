@@ -1,0 +1,5 @@
+{
+  "name": "Flora Tissues Inventory Assistant",
+  "description": "Smart inventory tracking system for Flora Tissues with AI-powered transfer management, warehouse logs, and shift reporting.",
+  "requestFramePermissions": []
+}
